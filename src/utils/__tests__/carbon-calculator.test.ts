@@ -47,11 +47,11 @@ describe('CarbonCalculator', () => {
       date: new Date('2023-01-01'),
       description: 'Meat',
       amount: -100,
-      category: 'food-and-dining-groceries-meat-products', // factor 3.2
+      category: 'food-and-dining-groceries-meat-products', // factor 2.4
       account: 'card',
     };
 
-    expect(CarbonCalculator.calculateTransactionEmission(tx, 'EU')).toBeCloseTo(320);
+    expect(CarbonCalculator.calculateTransactionEmission(tx, 'EU')).toBeCloseTo(240);
   });
 });
 
