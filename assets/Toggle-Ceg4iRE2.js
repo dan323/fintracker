@@ -1,0 +1,1 @@
+import"./rolldown-runtime-BLXQ4ufn.js";import{n,t}from"./vendor_react-D8AVimgO.js";import{t as e}from"./index-Cb4i2ZFu.js";n();var r=t(),i=({className:n,textOn:t,textOff:i,onToggle:a,label:o})=>{let s=new Map;return s.set(`on`,t),s.set(`off`,i),r.jsx(e,{onToggle:n=>a(n===`on`),className:n,label:o,states:[`on`,`off`],stateTexts:s})};export{i as t};
